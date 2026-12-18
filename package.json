@@ -1,7 +1,7 @@
 {
     "name": "chaos-assets-bundle",
     "displayName": "Chaos Assets Bundle",
-    "version": "2.6.0",
+    "version": "2.7.0",
     "private": true,
     "description": "An asset bundle for developers",
     "type": "module",
@@ -54,7 +54,7 @@
     },
     "packageManager": "pnpm@12.4.1",
     "engines": {
-        "node": ">=22.0.0",
+        "node": ">=24.24.0",
         "pnpm": ">=11.3.0"
     },
     "terascope": {
